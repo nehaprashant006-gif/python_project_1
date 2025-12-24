@@ -7,7 +7,6 @@ This is my first python project.
 
 This is a simple command-line diary writer application built using Python.
 <br>
-
 Users can write daily diary entries and read previous entries stored in a text file.
 <br>
 
